@@ -9,15 +9,6 @@
 </ul>
 
 
-<h1> 회의록</h1>
-<ul>
-<li><a href="https://github.com/wisdom08/your-news/wiki/220831">220831</a></li>
-<li><a href="https://github.com/wisdom08/your-news/wiki/220829">220829</a></li>
-<li><a href="https://github.com/wisdom08/your-news/wiki/220827">220827</a></li>
-<li><a href="https://github.com/wisdom08/your-news/wiki/220826">220826</a></li>
-</ul>
-
-
 <h1> 의사결정 고민 </h1>
 <ul>
 <li><a href="">??</a></li>
@@ -30,6 +21,21 @@
 <li><a href="">??</a></li>
 <li><a href="">!!</a></li>
 </ul>
+
+
+<h1> 히스토리 </h1>
+<ul>
+<li><a href="https://github.com/wisdom08/your-news/wiki/220831">첫 번째 기획: (대)실패</a></li>
+</ul>
+
+<h1> 회의록</h1>
+<ul>
+<li><a href="https://github.com/wisdom08/your-news/wiki/220831">220831</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/220829">220829</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/220827">220827</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/220826">220826</a></li>
+</ul>
+
 
 <h1>컨벤션</h1>
 <ul>
