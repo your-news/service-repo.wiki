@@ -2,10 +2,10 @@
 <h1>프로젝트 소개</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/your-news/wiki/%EA%B8%B0%ED%9A%8D">기획</a></li>
-<li><a href="https://naver.com">아키텍처</a></li>
-<li><a href="https://naver.com">ERD</a></li>
-<li><a href="https://naver.com">API</a></li>
-<li><a href="https://naver.com">와이어프레임</a></li>
+<li><a href="">아키텍처</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/ERD">ERD</a></li>
+<li><a href="">API</a></li>
+<li><a href="">와이어프레임</a></li>
 </ul>
 
 
