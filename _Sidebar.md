@@ -10,41 +10,24 @@
 
 
 <h1> 회의록</h1>
-  <details>
-<summary>
-월~토 오후 3시 회의
-</summary>
-  </details>
 <ul>
 <li><a href="">220902</a></li>
 <li><a href="">220901</a></li>
 </ul>
-</details>
+
 
 <h1> 의사결정 고민 </h1>
-  <details>
-<summary>
-고민
-</summary>
-  </details>
 <ul>
 <li><a href="">??</a></li>
 <li><a href="">!!</a></li>
 </ul>
-</details>
+
 
 <h1> 트러블슈팅 </h1>
-  <details>
-<summary>
-트러블슈팅
-</summary>
-  </details>
 <ul>
 <li><a href="">??</a></li>
 <li><a href="">!!</a></li>
 </ul>
-</details>
-
 
 <h1>컨벤션</h1>
 <ul>
@@ -55,17 +38,12 @@
 </ul>
 
 <h1> 회고 </h1>
-  <details>
-<summary>
-마지막 기록
-</summary>
-  </details>
 <ul>
 <li><a href="">노정민</a></li>
 <li><a href="">변지혜</a></li>
 <li><a href="">이동욱</a></li>
 <li><a href="">장혜진</a></li>
 </ul>
-</details>
+
 
 
