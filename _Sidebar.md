@@ -5,7 +5,7 @@
 <li><a href="">아키텍처</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/ERD">ERD</a></li>
 <li><a href="">API</a></li>
-<li><a href="https://www.figma.com/file/Q4oiJ2CopOdsFnl6pKqbYE/당신%3A당신의-신문?node-id=0%3A1">와이어프레임</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84">와이어프레임</a></li>
 </ul>
 
 
