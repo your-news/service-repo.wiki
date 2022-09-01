@@ -29,10 +29,9 @@
 </ul>
 
 <details>
-<summary>회의록</summary>
+<summary><h1> 회의록</h1></summary>
 <div markdown="1">
 
-<h1> 회의록</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/your-news/wiki/220901">220901</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/220831">220831</a></li>
