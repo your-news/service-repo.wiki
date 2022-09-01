@@ -28,6 +28,10 @@
 <li><a href="https://github.com/wisdom08/your-news/wiki/%EC%B2%AB-%EB%B2%88%EC%A7%B8-%EA%B8%B0%ED%9A%8D">첫 번째 기획: (대)실패</a></li>
 </ul>
 
+<details>
+<summary>회의록</summary>
+<div markdown="1">
+
 <h1> 회의록</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/your-news/wiki/220901">220901</a></li>
@@ -36,6 +40,11 @@
 <li><a href="https://github.com/wisdom08/your-news/wiki/220827">220827</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/220826">220826</a></li>
 </ul>
+
+</div>
+</details>
+
+
 
 
 <h1>컨벤션</h1>
