@@ -28,8 +28,9 @@
 <li><a href="https://github.com/wisdom08/your-news/wiki/%EC%B2%AB-%EB%B2%88%EC%A7%B8-%EA%B8%B0%ED%9A%8D">첫 번째 기획: (대)실패</a></li>
 </ul>
 
+<h1> 회의록</h1>
 <details>
-<summary><h1> 회의록</h1></summary>
+<summary>접기/펼치기 버튼</summary>
 <div markdown="1">
 
 <ul>
