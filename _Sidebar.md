@@ -34,7 +34,7 @@
 <div markdown="1">
 
 <ul>
-<li><a href="https://github.com/wisdom08/your-news/wiki/220902">220901</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/220902">220902</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/220901">220901</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/220831">220831</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/220829">220829</a></li>
