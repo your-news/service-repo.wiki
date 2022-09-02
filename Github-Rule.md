@@ -2,6 +2,7 @@
 > ## issue, pull requests, Projects, Wiki 활용
 
 ## branch 전략: git flow
+![Untitled](https://user-images.githubusercontent.com/61692282/188093154-8c50b6b4-1c75-4ef8-a439-37525e6b70d7.png)
 - main > develop > feature/#<issueNumber>-작업키워드(단어별 `_` 구분)
 - branch name 은 소문자로 작성
 - feature#12**-**google_login_make_sample_test_mola ← 이런 느낌으로 하면 될 것 같습니다.
