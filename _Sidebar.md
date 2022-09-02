@@ -50,9 +50,8 @@
 <h1>컨벤션</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/your-news/wiki/Team-Rule">Team Rule</a></li>
-<li><a href="https://github.com/wisdom08/your-news/wiki/Github-Rule">Gihub Rule</a></li>
-<li><a href="https://naver.com">Commit Convention</a></li>
-<li><a href="https://naver.com">Coding Convention</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/Github-Rule">Github Rule</a></li>
+<li><a href="https://github.com/wisdom08/your-news/wiki/Coding-Convention">Coding Convention</a></li>
 </ul>
 
 <h1> 회고 </h1>
