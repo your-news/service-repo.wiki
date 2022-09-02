@@ -1,0 +1,5 @@
+- main > develop > feature/#<issueNumber>-작업키워드(단어별 `_` 구분)
+- branch name 은 소문자로 작성
+- feature#12**-**google_login_make_sample_test_mola ← 이런 느낌으로 하면 될 것 같습니다.
+- 이슈와 PR은 상세히 작성하며 **양심을 걸고** 꼼꼼하게 작성하도록 한다.
+- [참고: github branch naming convention](https://codingsight.com/git-branching-naming-convention-best-practices/)
