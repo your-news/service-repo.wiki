@@ -1,0 +1,6 @@
+- 협업 시, 가능한 한 사용하는 언어의 코드 컨벤션을 지켜야 한다.
+    - 다른 사람이 작성한 코드는 내가 작성한 코드보다 이해하기가 더 어렵다. 하지만 기본적인 컨벤션을 지킨다면 본인이 작성한 코드의 가독성을 높여준다.
+- [참고: 자바 컨벤션](https://google.github.io/styleguide/javaguide.html)
+- [참고: 자바스크립트 컨벤션](https://standardjs.com/readme-kokr.html)
+- [참고: public? private? 자바 메소드 정렬 순서는 어떻게 해야 할까?](https://velog.io/@sojukang/public-private-%EC%9E%90%EB%B0%94-%EB%A9%94%EC%86%8C%EB%93%9C-%EC%A0%95%EB%A0%AC-%EC%88%9C%EC%84%9C%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%ED%95%B4%EC%95%BC-%ED%95%A0%EA%B9%8C)
+- [참고: 나누기](https://www.youtube.com/watch?v=NaeXpswLvxk&list=PLwouWTPuIjUg0dmHoxgqNXyx3Acy7BNCz&index=2)
