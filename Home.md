@@ -1,1 +1,1 @@
-기록
+Welcome to the your-news wiki!
