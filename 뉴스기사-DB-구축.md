@@ -18,18 +18,82 @@
 
 ![image](https://user-images.githubusercontent.com/84966961/187826716-434e7b33-7748-4dc6-839c-16c2437ab33b.png)
 
- 최초 200개당 약 10분 정도가 걸렸으며 이 속도로는 목표한 양의 데이터를 구축할 시간이 부족하다는 것을 깨달았습니다. 
+ 최초 200개당 약 10분 정도가 걸렸으며 이 속도로는 목표한 양의 데이터를 구축할 시간이 부족하다는 것을 인지했습니다. 
 
  최초 기획으로는 대량의 데이터를 구축하여 발생하는 검색 기능 개선을 목표로 잡았기에 단순히 데이터를 주입하는 과정에서 너무 많은 시간이 소요되는 것은 비효율적이기에 이를 개선해야만 했습니다.
 
  데이터를 DB에 집어넣는 과정에서 왜 이렇게 느린가에 대한 이유를 추정해보자면 다음과 같았습니다.
 
- 데이터에서 정규화로 정제하여 넣는 과정에서 인물, 장소, 기관, 키워드 등과 같은 column 값들이 쪼개지게 되고, 이 때 1개의 row 당 insert해야하는 SQL 문이 약 70~80개 정도가 되기 때문에 시간이 오래걸리는 것으로 파악했습니다.
+![image](https://user-images.githubusercontent.com/84966961/189490317-04187924-5cf0-451d-8c2a-bc721d28371c.png)
 
-##
+ 데이터에서 정규화로 정제하여 넣는 과정에서 인물, 장소, 기관, 키워드 등과 같은 column 값들이 쪼개지게 되고, 이 때 다음 그림과 같이 1개의 row 당 insert해야하는 SQL 문이 약 70~80개 정도가 되기 때문에 시간이 오래걸리는 것으로 파악했습니다.
+
+![image](https://user-images.githubusercontent.com/84966961/189490985-b832dc18-58d8-42af-914b-9284b9a3c4aa.png)
+
 
 ## 회의 및 해결
 
-|**정규화**|**역정규화**|
-|-|-|
-|![image](https://user-images.githubusercontent.com/84966961/187825565-040a20f8-a4e9-4ed3-9691-34d2db39fff2.png)|![image](https://user-images.githubusercontent.com/84966961/187825611-370c2bef-c1b7-49fd-b26c-3d5c0cff2e0c.png)|
+회의 결과로는 ACID 규칙을 지킬 수 없지만 데이터 무결성이 깨질수 있는 위험을 무릅쓰고 원활한 데이터 획득을 위하여 역정규화(반정규화 - De-Normalization)를 시행하기로 했습니다.
+
+|**정규화**||**역정규화**|
+|-|-|-|
+|![image](https://user-images.githubusercontent.com/84966961/187825565-040a20f8-a4e9-4ed3-9691-34d2db39fff2.png)|![image](https://user-images.githubusercontent.com/84966961/189491289-706c8cf2-5966-4757-9d2c-7b5cd24e3439.png)|![image](https://user-images.githubusercontent.com/84966961/189491311-8aef636c-3c37-47e8-b4ad-560af1e18223.png)|
+
+### 역정규화의 결과
+
+해당 선택의 결과로는 데이터 Input의 성능이 증가하게 되었습니다.
+
+아래 그래프처럼 기존 정규화된 데이터 입력 시간에서는 633초에 200건의 데이터를 넣었으나 역정규화를 함으로써 약 576초동안 5천 건의 데이터를 삽입할 수 있었고, 대량의 데이터를 구축하기 위하여 최소한의 삽입 성능은 획득되었다고 판단하였습니다.
+
+|**정규화**||**역정규화**|
+|-|-|-|
+|![image](https://user-images.githubusercontent.com/84966961/189491186-5fdbcc55-c44f-41e7-8e31-b2f5c81c520b.png)|![image](https://user-images.githubusercontent.com/84966961/189491290-84ac93a2-f3b4-4ed1-8bf3-7eaae33b5cf3.png)|![image](https://user-images.githubusercontent.com/84966961/189491195-d852bd48-da22-43a0-8af1-019f082e2795.png)|
+
+### 추가적으로 얻은 결과
+
+ - 엑셀 파일에 들어있는 데이터 양이 크면 클수록 반복하여 삽입함에 따라 process 성능이 감소되는 것을 감지하였습니다.
+ - 5천 건의 경우 10분이 채걸리지 않지만 5만 건을 연속적으로 삽입했을 때 성능 누수가 발생하여 8시간이 넘는 시간이 걸렸고, 데이터 입력 시간이 급격히 낮아지는 구간을 벤치마크하여 파악하고, 한 파일당 약 1만 5천 건(row) 정도를 기준으로 잡아 분리하여 데이터 입력을 하기로 결정했습니다.
+
+## Local DB와 RDS 사용
+
+데이터를 집어넣는 DB 환경에 따라 속도가 달라질 수 있다는 판단을 하였기에 직접 RDS에 넣는 속도 비교도 진행해보았습니다.
+
+역정규화한 데이터 5000건을 직접 RDS로 넣어본 결과 총 1052370ms의 시간이 걸렸고, 분으로 환산하면 약 17분 30초 정도 였습니다. 로컬 DB로의 삽입 속도가 약 9분 30초 정도 였다는 것과 데이터의 양이 많아질수록 더 시간이 걸린다는 것을 인지하여 RDS에 데이터를 빠르게 넣을 방법을 강구했습니다.
+
+![image](https://user-images.githubusercontent.com/84966961/189492538-0ec8ead5-5e2e-4991-82f2-51a869a5675a.png)
+
+## 데이터를 넣는 방식
+
+데이터를 DB에 넣을 수 있는 방식을 찾아보고 생각해본 결과 크게 3가지로 정리했습니다.
+
+1. 현재 방식처럼 엑셀 파일을 읽어 RDS로 직접 insert
+2. JPA가 로컬 DB로 insert하고 구축된 DB를 RDS로 dump파일을 이용해 마이그레이션
+3. csv 파일을 직접 RDS에 넣기
+
+![image](https://user-images.githubusercontent.com/84966961/189492354-aae46651-2385-4058-afae-c51913e70c4c.png)
+
+ 1번 방법은 오래걸리지만 확실한 방법이라고 생각했습니다. 하지만 개발자는 반복된 노동을 싫어합니다. 누군가는 DB에 데이터를 넣기 위해 시간을 소모해야 하므로 프로젝트의 시간을 아끼기 위하여 다른 방법을 찾고자 했습니다.
+ 
+ 2번 local에 데이터를 넣고 MySql의 dump 기능을 사용하여 마이그레이션하는 방법입니다.
+ 
+ 3번 방법은 데이터를 RDS로 넣을 때는 편하지만 엑셀 데이터를 전처리를 해야하고, 뉴스기사 필터 기능을 위한 `분류` 데이터는 정규화가 되어 테이블에 저장되기 때문에 뉴스 기사 ID 값이 필요하므로 바로 데이터를 넣는 것은 불가능하다고 생각했습니다. 
+
+따라서 로컬 DB를 구성하여 정규화된 정보들을 모으고 주기적으로 MySQL의 기능인 mysqldump 명령어를 사용하여 동기화를 시켜주었습니다. 몇 만건의 데이터를 동기화하는데 불과 약 30초 정도의 시간이 소요되어 jpa 입력보다 월등히 빠른 속도를 보여주었습니다.
+
+```
+mysqldump -u root ^
+    --databases yournews ^
+    --single-transaction ^
+    --compress ^
+    --order-by-primary  ^
+    --routines=0 ^
+    --triggers=0 ^
+    --events=0 ^
+    -p<PASSWORD> | mysql -u admin ^
+        --port=3306 ^
+        --host=<RDS ENDPOINT> ^
+        -p<RDS PASSWORD>
+```
+
+
+
