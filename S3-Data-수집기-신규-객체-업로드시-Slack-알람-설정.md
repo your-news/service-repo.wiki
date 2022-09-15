@@ -157,5 +157,5 @@ slack 결과
 ![](https://i.imgur.com/esg2uZm.png)
 
 
-작성자 : 이동욱
-message : 궁금하신것 있으시면 물어보세용
+작성자 : 이동욱 <br>
+P.S. 궁금하신것 있으시면 물어보세용
