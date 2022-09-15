@@ -31,6 +31,9 @@ sudo update-alternatives --install /usr/bin/pip pip /usr/bin/pip3 1
 date
 ```
 
+![](https://i.imgur.com/ghgkwU6.png)
+
+
 ### root 로그인 
 
 권한이 있는 root로 로그인해서 localtime 을 변경해야한다.
@@ -43,6 +46,22 @@ sudo su - root
 sudo rm /etc/localtime
 sudo ln -s /usr/share/zoneinfo/Asia/Seoul /etc/localtime
 ```
+
+![](https://i.imgur.com/abcUqOm.png)
+
+### 재접속 후 결과 확인
+
+다시 ubuntu 계정으로 돌아가고 싶다면 재접속을 하던지 다음 코드를 입력하면 된다.
+
+```
+su - ubuntu
+```
+
+다시 ubuntu 계정으로 돌아와 date 로컬타임인지 확인
+
+![](https://i.imgur.com/ajk3VVP.png)
+
+
 
 ## 파이썬 패키지 설치
 
@@ -134,4 +153,23 @@ nohup 실행한 폴더로 이동하여 다음 코드 실행
 
 ```
 vi nohup.out
+```
+
+
+
+## ubuntu 18.04 세팅
+
+### 재접속 후 결과 확인
+
+
+```
+sudo apt install python3.8
+sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.8
+```
+
+
+## pip 업그레이드
+
+```
+python -m pip install --upgrade pip
 ```
