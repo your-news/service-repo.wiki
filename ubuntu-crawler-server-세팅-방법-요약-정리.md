@@ -18,6 +18,9 @@ sudo apt-get install -y python3-pip
 sudo update-alternatives --install /usr/bin/pip pip /usr/bin/pip3 1
 ```
 
+> pip란?
+> [요약 정리 보러가기](https://m.blog.naver.com/complusblog/221177123238)
+
 ## 서버 시간세팅
 
 본인은 크롤러에서 현재 시간 log를 찍을 것이기에 KST 로 변경함. UCT 사용한다면 굳이 하지 않아도 됨.
@@ -27,8 +30,6 @@ sudo update-alternatives --install /usr/bin/pip pip /usr/bin/pip3 1
 ```
 date
 ```
-
-[##_Image|kage@bpP10a/btrLZQkE95W/bbsudtxuIrqaCCc2EG90P1/img.png|CDM|1.3|{"originWidth":343,"originHeight":33,"style":"alignCenter"}_##]
 
 ### root 로그인 
 
