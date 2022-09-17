@@ -24,7 +24,8 @@
 
 
 <h1> 히스토리 </h1>
-<ul>
+<ul
+<li><a href=">https://github.com/your-news/service-repo/wiki/무중단배포를-구축하면서-정리한-내용">무중단배포를-구축하면서-정리한-내용</a></li>
 <li><a href="https://github.com/your-news/service-repo/wiki/데이터-수집에서-Spring-data-search-API">데이터수집에서 Spring data search API</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/%EC%B2%AB-%EB%B2%88%EC%A7%B8-%EA%B8%B0%ED%9A%8D">첫 번째 기획: (대)실패</a></li>
 </ul>
