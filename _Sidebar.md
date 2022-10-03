@@ -2,7 +2,7 @@
 <h1>프로젝트 소개</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/your-news/wiki/%EA%B8%B0%ED%9A%8D">기획</a></li>
-<li><a href="">아키텍처</a></li>
+<li><a href="https://github.com/your-news/service-repo/wiki/architecture">아키텍처</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/ERD">ERD</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/API-%EC%84%A4%EA%B3%84">API</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/%EC%99%80%EC%9D%B4%EC%96%B4%ED%94%84%EB%A0%88%EC%9E%84">와이어프레임</a></li>
