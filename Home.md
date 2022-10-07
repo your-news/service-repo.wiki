@@ -17,6 +17,12 @@
 
 <br>
 
+## 서비스 아키텍처 
+
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/84966961/194447195-05616146-a40b-4ec8-869d-b3488f799dfe.png">
+
+<br>
+
 ## 서비스 시연 영상
 
 <img width="317" alt="image" src="https://user-images.githubusercontent.com/84966961/194446586-b4a0c93b-c222-4160-aae6-84c609fcab28.png">
@@ -25,7 +31,7 @@
 
 <br>
 
-## 서비스 스택
+## 기술 스택
 
 Front : HTML / CSS / JS   
 Back : JAVA / Elasticsearch / Elasticbeanstalk / AWS S3 / AWS Lambda
