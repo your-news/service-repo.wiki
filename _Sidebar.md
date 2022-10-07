@@ -9,6 +9,12 @@
 </ul>
 
 
+<h1> 기술 구현 </h1>
+<ul>
+<li><a href="https://github.com/your-news/service-repo/wiki/S3-Data-%EC%88%98%EC%A7%91%EA%B8%B0-%EC%8B%A0%EA%B7%9C-%EA%B0%9D%EC%B2%B4-%EC%97%85%EB%A1%9C%EB%93%9C%EC%8B%9C-Slack-%EC%95%8C%EB%9E%8C-%EC%84%A4%EC%A0%95">S3 Data 수집기 신규 객체 업로드시 Slack 알람 설정</a></li>
+<li><a href=""></a></li>
+</ul>
+
 <h1> 의사결정 고민 </h1>
 <ul>
 <li><a href="">??</a></li>
