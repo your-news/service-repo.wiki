@@ -11,7 +11,7 @@
 
 <h1> 기술 구현 </h1>
 <ul>
-<li><a href="https://github.com/your-news/service-repo/wiki/Elasticsearch-xpack-%EB%B3%B4%EC%95%88-%EC%84%A4%EC%A0%95"></a>Elasticsearch xpack 보안 설정</li>
+<li><a href="[https://95%88-%EC%84%A4%EC%A0%95](https://github.com/your-news/service-repo/wiki/Elasticsearch-xpack-%EB%B3%B4%EC%95%88-%EC%84%A4%EC%A0%95#elasticsearch-xpack-%EB%B3%B4%EC%95%88-%EC%84%A4%EC%A0%95)"></a>Elasticsearch xpack 보안 설정</li>
 <li><a href="https://github.com/your-news/service-repo/wiki/Elasticsearch-%EB%A1%A4%EB%A7%81-%EC%97%85%EA%B7%B8%EB%A0%88%EC%9D%B4%EB%93%9C"></a>Elasticsearch 롤링 업그레이드</li>
 <li><a href="https://github.com/your-news/service-repo/wiki/S3-Data-%EC%88%98%EC%A7%91%EA%B8%B0-%EC%8B%A0%EA%B7%9C-%EA%B0%9D%EC%B2%B4-%EC%97%85%EB%A1%9C%EB%93%9C%EC%8B%9C-Slack-%EC%95%8C%EB%9E%8C-%EC%84%A4%EC%A0%95">S3 Data 수집기 신규 객체 업로드시 Slack 알람 설정</a></li>
 </ul>
