@@ -18,7 +18,6 @@
 
 <h1> 트러블슈팅 </h1>
 <ul>
-<li><a href="">??</a></li>
 <li><a href="https://github.com/your-news/service-repo/wiki/%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0-%EB%82%B4%EB%B6%80%EC%9D%98-%EB%A7%8E%EC%9D%80-%EC%83%A4%EB%93%9C-%EC%A1%B4%EC%9E%AC%EB%A1%9C-%EC%9D%B8%ED%95%9C-jvm-%ED%9E%99-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EC%9D%B4%EC%8A%88">클러스터 내부의 많은 샤드 존재로 인한 jvm 힙 메모리 이슈</a></li>
 </ul>
 
@@ -70,22 +69,11 @@
 </div>
 </details>
 
-
-
-
 <h1>컨벤션</h1>
 <ul>
 <li><a href="https://github.com/wisdom08/your-news/wiki/Github-Rule">Github Rule</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/Team-Rule">Team Rule</a></li>
 <li><a href="https://github.com/wisdom08/your-news/wiki/Coding-Convention">Coding Convention</a></li>
-</ul>
-
-<h1> 회고 </h1>
-<ul>
-<li><a href="">노정민</a></li>
-<li><a href="">변지혜</a></li>
-<li><a href="">이동욱</a></li>
-<li><a href="">장혜진</a></li>
 </ul>
 
 
