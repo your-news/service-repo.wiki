@@ -23,6 +23,7 @@
 
 <br>
 
+
 ## 서비스 시연 영상
 
 <img width="317" alt="image" src="https://user-images.githubusercontent.com/84966961/194446586-b4a0c93b-c222-4160-aae6-84c609fcab28.png">
@@ -36,3 +37,5 @@
 Front : HTML / CSS / JS   
 Back : JAVA / Elasticsearch / Elasticbeanstalk / AWS S3 / AWS Lambda
 
+## 서비스 ERD
+<img width="326" alt="image" src="https://user-images.githubusercontent.com/84966961/198510030-a2ce90e7-5118-4e51-b774-51cfced43ea6.png">
